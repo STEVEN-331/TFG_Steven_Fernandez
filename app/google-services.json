@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "301023720513",
+    "firebase_url": "https://carins-steven-default-rtdb.firebaseio.com",
+    "project_id": "carins-steven",
+    "storage_bucket": "carins-steven.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301023720513:android:14e34bf1df9c2d6ff502c0",
+        "android_client_info": {
+          "package_name": "com.example.tfg_steven"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "301023720513-9l3co4c29va2g7e1sjg2g5caenp2rprr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tfg_steven",
+            "certificate_hash": "f4f1c5ce41517cd0af00200edac4da35db389d45"
+          }
+        },
+        {
+          "client_id": "301023720513-jsbj6v0n97obq2mlnfj8qhk1pchq13m4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD_E-7_ukb6ozbM0V3t94NhkxZqOoYcpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "301023720513-jsbj6v0n97obq2mlnfj8qhk1pchq13m4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
